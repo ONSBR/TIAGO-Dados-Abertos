@@ -1,6 +1,6 @@
 # python:3.13.15-slim-trixie (digest fixado; a tag fica no comentario porque
 # o digest sozinho nao diz a versao). Precisa ser >= o requires-python.
-FROM python@sha256:46837ed3105db0029b6d656816185c6258e3b39690532fb782428e0a5fd76182
+FROM python@sha256:d7b6a37ac99f6b70421289ab39653d5afa3442dbf8da38fe9da1faed005561d8
 
 WORKDIR /app
 
